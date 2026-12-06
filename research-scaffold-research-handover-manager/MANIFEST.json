@@ -1,0 +1,40 @@
+{
+  "algorithm": "SHA-256",
+  "files": [
+    {
+      "path": "examples/NOAA_公开科研交接案例_导入包.zip",
+      "original_name": "NOAA_公开科研交接案例_导入包.zip",
+      "bytes": 5967675,
+      "sha256": "55af38e31ac2d834157fa4e952d20854595c5f5fbd33b1667190efa32e6a013c",
+      "git_blob_sha": "932d86a7cf685a0a4f6323d1735a51363646f090e26b35ee38d280c884a5e511"
+    },
+    {
+      "path": "evidence/复验-25855b7f680a.json",
+      "original_name": "复验-25855b7f680a.json",
+      "bytes": 96085,
+      "sha256": "d920cb243d29aa15277b33bbb6bb41e8270e5e3fc66239cc6408e15c9909e71b",
+      "git_blob_sha": "ab75d38f6ae6f26725668744c6b8d964467f082121cc489a169847e5a803c763"
+    },
+    {
+      "path": "packages/科研支架_文档分析版 (1).zip",
+      "original_name": "科研支架_文档分析版 (1).zip",
+      "bytes": 1708561,
+      "sha256": "62b9222c94dbd6ceb3e8dd9a2d38d728f4af7f5eb782631f995e4468a5f9ebd0",
+      "git_blob_sha": "7c83667ec3d2b6c042ebbea24ce9987d1c889a2caf4c7a5b1f6b8753b196528b"
+    },
+    {
+      "path": "docs/科研支架_最终版_匿名正文.pdf",
+      "original_name": "科研支架_最终版_匿名正文.pdf",
+      "bytes": 1783048,
+      "sha256": "549456ef1f5bf0f8a80858df871c47aef331c162a81e19aec8e780d31e9f654e",
+      "git_blob_sha": "0b984fe08ec896e3a9a595e2fd96d40811da0360431ad0bc27471a788495487b"
+    },
+    {
+      "path": "evidence/科研支架_最终版_正文与复核资料.zip",
+      "original_name": "科研支架_最终版_正文与复核资料.zip",
+      "bytes": 7247104,
+      "sha256": "e7a4612d23763e0c3c86ff11b6471048e86136a242409a04eb512829cb126585",
+      "git_blob_sha": "303f9747c5de4d89e8c0fa4f1aba3ec8b9e75db007e25d7ba9639b105ba4bbd1"
+    }
+  ]
+}
