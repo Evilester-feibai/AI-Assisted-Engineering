@@ -1,0 +1,180 @@
+{
+  "algorithm": "SHA-256",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 79,
+      "sha256": "c34357d573a3e1c59d2e581acad61942f33a06a3791cfe9429759864ebedec56"
+    },
+    {
+      "path": "build.mjs",
+      "bytes": 997,
+      "sha256": "d48fe0073ae6da3ac2eabc2a32c146e8c0ffd9e27598f4d9f47c98e1e97f9376"
+    },
+    {
+      "path": "docs/ORIGINAL_README.zh-CN.md",
+      "bytes": 8790,
+      "sha256": "6d0e50c2c4721e65471e01d6471836c559d4d3c5e39530e396ed67f905b69600"
+    },
+    {
+      "path": "docs/ORIGINAL_SELF_CHECK.zh-CN.md",
+      "bytes": 3482,
+      "sha256": "e6703f5f46482d2195b43e63dfe5e763256632e0fdeaf779b6d4ecb28bc307d9"
+    },
+    {
+      "path": "extension/app.js",
+      "bytes": 544721,
+      "sha256": "8df74443caad758db5d5668a508fbfaca515214ce43e801394956516f57b3cb4"
+    },
+    {
+      "path": "extension/background.js",
+      "bytes": 272,
+      "sha256": "57ca5594e41de8c0b3ae7379c913a2562a7628cd80d2015af78dca0e28798c0a"
+    },
+    {
+      "path": "extension/icon-128.png",
+      "bytes": 2342,
+      "sha256": "06e00c2fdcbe8e789bae5b240b7581615c98410d61ef7f44e52eb8eda1d846ae"
+    },
+    {
+      "path": "extension/icon-16.png",
+      "bytes": 412,
+      "sha256": "45184a8cc2d05b8f94917d53ff1870f92d9a4ed6bfcae78f156b647f551960c7"
+    },
+    {
+      "path": "extension/icon-32.png",
+      "bytes": 740,
+      "sha256": "4d1be188667a60cdefffeca693f82046e85a5525480710f363015e49a06b80de"
+    },
+    {
+      "path": "extension/icon-48.png",
+      "bytes": 1005,
+      "sha256": "aa9ab4a69b4863c9e4b1b943f709b68870df954a6d548933f1f4b602cb2933b4"
+    },
+    {
+      "path": "extension/index.html",
+      "bytes": 858,
+      "sha256": "6ddc20d5119cb59c1e5e2fddfd86f9f3dff897d0935bedb252e24e6665cdc7b8"
+    },
+    {
+      "path": "extension/manifest.json",
+      "bytes": 917,
+      "sha256": "4260ae0c3dce45cb3ce1673f0abd7895e27a6402325e902fe4485793dbf9b8d3"
+    },
+    {
+      "path": "extension/style.css",
+      "bytes": 14462,
+      "sha256": "3e65234e07cb3931ede193680a2f7f0e5c4811abc8f69b9eeed3bd14200dd03b"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1073,
+      "sha256": "ce6cb1abb42084de732d563ac80b577dd54a3144eaa45349e916e92a4ab7c950"
+    },
+    {
+      "path": "licenses/esbuild-LICENSE.txt",
+      "bytes": 1069,
+      "sha256": "b40ec5baec7bb34fa5b1c09521fa3cd52d5fad7adafed74932a2010d3612a681"
+    },
+    {
+      "path": "licenses/zod-LICENSE.txt",
+      "bytes": 1072,
+      "sha256": "3f1189b28e3866e0d979968d466b78f813f76827cfdca1fbb124cc0a5c8841f8"
+    },
+    {
+      "path": "originals/即创-三模式工作台.zip",
+      "bytes": 153959,
+      "sha256": "de8c4d9343d331aabe529714d8ccd5020b74b6ac63ced4b3539f2d079c863da4"
+    },
+    {
+      "path": "package.json",
+      "bytes": 219,
+      "sha256": "38fcf79f33057704cbc8fa76c522b31d5cdec946ca805bef3270b5660b464923"
+    },
+    {
+      "path": "packages/即创-三模式工作台_安全整理版.zip",
+      "bytes": 330778,
+      "sha256": "0e756a882febb94c948d596ce63c9e599fef46fea1cec7cb569cf36e3ffd4832"
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "bytes": 8777,
+      "sha256": "461b494c188416d94f6bbaff08f154f672cd8a8b010b8748a52a05df4735348b"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7182,
+      "sha256": "934186d718d19a2353e369a4dab0da5a5e7364f6037b443cc95ce6bc59345e95"
+    },
+    {
+      "path": "SECURITY_REVIEW.md",
+      "bytes": 4642,
+      "sha256": "3347a29da1681f5ae8f926ccfdb842d1046bc6f2fe0bf79e3a7a4229b1090c62"
+    },
+    {
+      "path": "src/app.js",
+      "bytes": 47294,
+      "sha256": "b86d48d22d952a17877e607365efd0b1f640699733b2fccb6968314ee5cde83e"
+    },
+    {
+      "path": "src/bridge.js",
+      "bytes": 3472,
+      "sha256": "c72e27e728805d96bf4d10f32c4ee03ce8e360c42cb340f82b892f4c02f656db"
+    },
+    {
+      "path": "src/core.js",
+      "bytes": 16502,
+      "sha256": "c6e26038794754f55bec7dec0cbb8fce50dcd762b3bf802aceaf87397bcc2d02"
+    },
+    {
+      "path": "src/index.html",
+      "bytes": 858,
+      "sha256": "6ddc20d5119cb59c1e5e2fddfd86f9f3dff897d0935bedb252e24e6665cdc7b8"
+    },
+    {
+      "path": "src/security.js",
+      "bytes": 780,
+      "sha256": "98ec40362968dec734690c41bcc93df029d30404bff2e764b118787d1f7c9494"
+    },
+    {
+      "path": "src/style.css",
+      "bytes": 14462,
+      "sha256": "3e65234e07cb3931ede193680a2f7f0e5c4811abc8f69b9eeed3bd14200dd03b"
+    },
+    {
+      "path": "src/vendor/domain.ts",
+      "bytes": 5214,
+      "sha256": "956047a6c91b83aafdd2b4a9f4bb892306b2317934901a1dbd3539b435deb506"
+    },
+    {
+      "path": "src/vendor/poster-render.ts",
+      "bytes": 3700,
+      "sha256": "b52418cac9fc87cf9e14226a7393f3e6ca73bab1c81b1f751d49cb64e2207384"
+    },
+    {
+      "path": "src/vendor/studio.ts",
+      "bytes": 7794,
+      "sha256": "282779914ee698eafe66178f145e452169f8459ae8b9e4e54c4cae63a7ed299b"
+    },
+    {
+      "path": "tests/core.test.js",
+      "bytes": 7954,
+      "sha256": "9afa111784cae58d7a3256dbdadd903e172fdbb702fa884de6e091061ab0140b"
+    },
+    {
+      "path": "tests/run.mjs",
+      "bytes": 716,
+      "sha256": "51ed8f596dbe860f38a62d0ae549bad1be6ffc41ffbd14ae94fd5d03d1b479fc"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 875,
+      "sha256": "7319c8819b3d3e303a94f957699ea0383f0a7e91a35f27049f112aafe7f5aae5"
+    },
+    {
+      "path": "即创-离线工作台.html",
+      "bytes": 559997,
+      "sha256": "8a2cae255654e70b0908f45c933b491c3090ec9a25200975b56251bd9d42438c"
+    }
+  ]
+}
