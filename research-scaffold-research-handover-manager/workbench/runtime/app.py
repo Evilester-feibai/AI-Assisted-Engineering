@@ -1,3 +1,4 @@
+import asyncio
 import json
 import zipfile
 import tempfile
@@ -434,8 +435,6 @@ async def first_analysis(pid:str,req:Operation):
         if aid and aid not in s['files'].values(): raise HTTPException(422,'所选材料不在当前版本')
         catalog=s.get('catalog',{})
         scope_check(s,req)
-        materials,coverage=await run_in_threadpool(read_scope,s,req.question,aid,req.allowed)
-        if not materials: raise HTTPException(422,'没有可读正文。请加入文本、表格或可解析文档。')
         selected_sheet=None
         if aid and catalog:
             path=next(p for p in paths if s['files'][p]==aid)
@@ -447,6 +446,14 @@ async def first_analysis(pid:str,req:Operation):
             "WHERE project=? AND version<=? AND state IN ('succeeded','partial','waiting_input') ORDER BY rowid DESC LIMIT 4",
             (pid,req.version))]
         previous=[{'text':f['text'][:500],'stale':f.get('stale',False)} for f in s['findings'][-6:]]
+    # Cancelling a coroutine cannot stop a running SQLite reader in a worker thread.
+    reader=asyncio.create_task(run_in_threadpool(read_scope,s,req.question,aid,req.allowed))
+    try:
+        materials,coverage=await asyncio.shield(reader)
+    except asyncio.CancelledError:
+        await asyncio.gather(reader,return_exceptions=True)
+        raise
+    if not materials: raise HTTPException(422,'没有可读正文。请加入文本、表格或可解析文档。')
     payload={'stage':'first_analysis','question':req.question,'version':req.version,'selection':req.selection.model_dump(),
              'materials':materials,'existing_handoff':s['handoff'],'published_findings':previous,'prior_runs':prior_runs,
              'selected_sheet':selected_sheet,
@@ -490,7 +497,7 @@ async def inspect_brief(jid:str):
 
 @app.post('/api/brief-jobs/{jid}/cancel')
 async def stop_brief(jid:str):
-    return brief_jobs.cancel_brief(jid)
+    return await brief_jobs.cancel_brief(jid)
 
 
 @app.post('/api/projects/{pid}/runs')

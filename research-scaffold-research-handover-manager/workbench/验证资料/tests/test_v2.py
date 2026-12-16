@@ -1,6 +1,7 @@
 import asyncio
 import json
 import time
+import threading
 import unittest
 from unittest.mock import patch
 
@@ -99,10 +100,23 @@ class WorkflowTests(unittest.TestCase):
 
     def test_cancel_brief_and_snapshot_change(self):
         self.project()
-        with patch('app.receive_brief',lambda *args:asyncio.sleep(10)):
+        import app
+        started, finished = threading.Event(), threading.Event()
+        read = app.read_scope
+        def slow_read(*args):
+            started.set()
+            try:
+                time.sleep(.15)
+                return read(*args)
+            finally:
+                finished.set()
+        with patch('app.read_scope', slow_read), patch('app.receive_brief') as receive:
             j=self.client.post(self.path+'/brief-jobs',json=dict(version=1,mode='mock')).json()
             url='/api/brief-jobs/'+j['id']
+            self.assertTrue(started.wait(3))
             self.assertEqual(self.client.post(url+'/cancel').json()['state'],'cancelled')
+            self.assertTrue(finished.is_set(), '取消返回前应释放后台读取资源')
+            receive.assert_not_called()
         self.upload({'new.md':b'new','notes/zzz.md':b'new'},pid=self.path.split('/')[-1],version=1)
         delta=self.client.get(self.path).json()['delta']
         self.assertEqual(delta['新增材料'],['new.md'])
