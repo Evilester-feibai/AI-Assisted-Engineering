@@ -1,0 +1,79 @@
+{
+  "n": 8,
+  "exact": 4,
+  "tp": 3,
+  "fp": 0,
+  "fn": 6,
+  "predictions_sha256": "321e53d7c4af1216c91d07b5c408bbc3560c7485d9f5a4ba5b80606f0b06a0a2",
+  "rows": [
+    {
+      "case": "1a7fd255",
+      "expected": [
+        "needs_dictionary"
+      ],
+      "predicted": [
+        "needs_dictionary"
+      ],
+      "exact": true
+    },
+    {
+      "case": "24336da4",
+      "expected": [
+        "duplicate"
+      ],
+      "predicted": [],
+      "exact": false
+    },
+    {
+      "case": "68ff22e0",
+      "expected": [],
+      "predicted": [],
+      "exact": true
+    },
+    {
+      "case": "7b396bb2",
+      "expected": [
+        "duplicate",
+        "encoding",
+        "gap"
+      ],
+      "predicted": [
+        "encoding"
+      ],
+      "exact": false
+    },
+    {
+      "case": "a31a91a0",
+      "expected": [
+        "duplicate",
+        "gap"
+      ],
+      "predicted": [],
+      "exact": false
+    },
+    {
+      "case": "b6ccdaac",
+      "expected": [
+        "encoding"
+      ],
+      "predicted": [
+        "encoding"
+      ],
+      "exact": true
+    },
+    {
+      "case": "ddef695d",
+      "expected": [],
+      "predicted": [],
+      "exact": true
+    },
+    {
+      "case": "ec1388c3",
+      "expected": [
+        "gap"
+      ],
+      "predicted": [],
+      "exact": false
+    }
+  ]
+}
