@@ -8,13 +8,21 @@ A local research workbench that connects evidence review with traceable research
 
 ## 中文说明
 
+### 科研交接版 2.0
+
+**[下载工作台 ZIP](packages/科研支架_科研交接版2.0.zip)** · [浏览源码与使用说明](workbench/) · [版本清单](MANIFEST.json)
+
+本版新增发送前选材、首轮后台任务、逐条引文检查、按事实比较双模型意见、PDF 报告和人工编辑写回。解压后使用启动脚本，核对左下角“科研交接版 2.0”。原参赛包和历史证据保留在下方。更新时请先关闭旧服务并备份 var 文件夹。
+
+[Download the 2.0 workbench](packages/科研支架_科研交接版2.0.zip) · [Source and verification](workbench/). The original competition artifacts below are unchanged.
+
 ### 项目定位
 
 帮助接手项目的研究者理解研究目标、当前进展、已有证据及下一步行动，并辅助复验异常结果：区分假设、设计与数据操作方面的疑点，证据不足时明确补证需求。材料整理、归档和基础分析服务于这一交接与复验流程。
 
 文档分析版支持目录、ZIP、表格和研究文档导入、首轮简报、单模型或双模型审阅、只读证据回查，以及 Word、Markdown、JSON 报告导出。核查发现经人工审阅后可写回交接记录，供后续研究者继续使用。
 
-### 文件导航
+### 参赛归档文件
 
 五份原文件均保留原名及原始字节，按用途归档。压缩包保留完整内容，下载解压后使用。
 
@@ -28,7 +36,7 @@ A local research workbench that connects evidence review with traceable research
 
 文件大小与 SHA-256 见 [MANIFEST.json](MANIFEST.json)。程序包内随附的旧版介绍 PDF 与单独的最终正文并存；阅读最终稿请使用上表的最终匿名正文。
 
-### 快速开始
+### 参赛原版快速开始
 
 1. 下载程序包 ZIP，完整解压至可写目录。
 2. 安装 Python 3.10 或更新版本，推荐 3.11 / 3.12。

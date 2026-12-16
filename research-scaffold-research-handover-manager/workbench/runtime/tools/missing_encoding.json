@@ -1,0 +1,9 @@
+{
+  "id": "missing_encoding",
+  "version": "1.0",
+  "scope": "CO(GT) 小时均值",
+  "required_evidence": ["字段说明中的缺测约定", "观测表", "原流程配置"],
+  "tool": "aggregate.py",
+  "check": "按文档指定的编码统计匹配记录，验证原流程是否把这些记录纳入小时均值。",
+  "limits": "修正后的均值只描述有效观测。缺失位置的真实浓度仍未知。"
+}

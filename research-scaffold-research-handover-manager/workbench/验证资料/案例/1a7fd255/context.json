@@ -1,0 +1,9 @@
+{
+  "exclude_declared_missing": false,
+  "missing_code": null,
+  "missing_code_field": null,
+  "expected_interval_hours": 1,
+  "series_count": 1,
+  "station_count": 1,
+  "timezone": null
+}
